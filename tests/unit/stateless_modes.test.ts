@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The stateless (`streaming: false`) modes and the uniform standalone config
  * resolution across the config / flags / logging / jobs sub-clients:

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Resolution-cache behaviour: hit/miss accounting, LRU eviction, and
  * context-sensitive cache keys. Exercised through the synchronous

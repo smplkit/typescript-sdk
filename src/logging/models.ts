@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Logger / LogGroup active-record models.
  */

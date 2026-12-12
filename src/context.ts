@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Per-request evaluation context for context-sensitive lookups (flags today,
  * likely more later).

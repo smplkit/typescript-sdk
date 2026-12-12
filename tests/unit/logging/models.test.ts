@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, it, expect, vi } from "vitest";
 import { Logger, LogGroup } from "../../../src/logging/models.js";
 import { LogLevel, LoggerEnvironment } from "../../../src/logging/types.js";

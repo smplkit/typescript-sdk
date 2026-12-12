@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Global test setup — runs once per test file (vitest `setupFiles`).
  *

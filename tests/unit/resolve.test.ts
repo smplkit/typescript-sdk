@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Integration tests: SmplClient constructor with config resolution.
  *

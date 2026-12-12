@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, it, expect, vi } from "vitest";
 import { Environment, ContextType, Service } from "../../../src/platform/models.js";
 import { EnvironmentClassification, Color } from "../../../src/platform/types.js";

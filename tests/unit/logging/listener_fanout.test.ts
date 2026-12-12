@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Diagnostic tests for the change-listener fanout contract.
  *

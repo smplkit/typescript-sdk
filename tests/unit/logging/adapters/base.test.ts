@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, it, expect, vi } from "vitest";
 import type { LoggingAdapter } from "../../../../src/logging/adapters/base.js";
 

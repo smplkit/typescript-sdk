@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Typed flag handles: the async declaration methods on FlagsClient
  * (`booleanFlag` / `stringFlag` / `numberFlag` / `jsonFlag`) and the typed

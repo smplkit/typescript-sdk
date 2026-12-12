@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, expect, it } from "vitest";
 import { Context } from "../../../src/flags/types.js";
 import { ContextRegistrationBuffer } from "../../../src/buffer.js";

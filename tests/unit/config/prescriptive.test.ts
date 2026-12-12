@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the live surface of the fused ConfigClient: lazy auto-connect
  * (`_ensureConnected` → flush discovery → fetch + resolve all configs →

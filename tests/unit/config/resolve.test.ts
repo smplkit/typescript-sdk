@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, expect, it } from "vitest";
 import { deepMerge, resolveChain } from "../../../src/config/resolve.js";
 import type { ChainConfig } from "../../../src/config/resolve.js";

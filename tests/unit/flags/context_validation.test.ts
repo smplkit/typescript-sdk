@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for Context boundary validation + identity locking (rule 6 of PR #127).
  */

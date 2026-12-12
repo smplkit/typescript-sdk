@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Context-registration buffer — shared by `client.platform.contexts` and the
  * flags runtime client.

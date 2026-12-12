@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Level resolution algorithm: pick a logger's effective level from its own
  * override, its group, its dot-notation ancestors, and the system default.

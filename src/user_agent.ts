@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Default User-Agent identity for every outbound request the SDK makes.
  *

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Built-artifact guard for the `@smplkit/sdk/<subsystem>` edge subpath
  * entries (the "dist verification" the edge-entry contract relies on):

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { EventStream } from "../../src/event_stream.js";
 import type { MetricsReporter } from "../../src/_metrics.js";

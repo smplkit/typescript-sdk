@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * In-memory bounded buffer + interval-driven flush for fire-and-forget audit emits.
  *

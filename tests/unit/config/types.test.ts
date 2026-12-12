@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, expect, it, vi } from "vitest";
 import { Config, ConfigEnvironment, ConfigItem, ItemType } from "../../../src/config/types.js";
 import type { ConfigModelClient } from "../../../src/config/types.js";

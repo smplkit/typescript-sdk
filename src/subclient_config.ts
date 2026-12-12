@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Shared config resolution for standalone sub-clients — pure module.
  *

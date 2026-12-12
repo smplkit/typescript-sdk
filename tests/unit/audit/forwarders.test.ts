@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the fused {@link AuditClient}'s SIEM forwarder surface —
  * `client.forwarders.*` — plus the active-record {@link Forwarder}

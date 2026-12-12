@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * smplkit — Official TypeScript SDK for the smplkit platform.
  *

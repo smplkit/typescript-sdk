@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The Smpl Account client — account-level settings on `client.account`.
  *

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Resolution algorithm for config inheritance chains.
  */

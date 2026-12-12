@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Config model + ConfigItem + ConfigEnvironment.
  */

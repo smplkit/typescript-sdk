@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Flag model: save/delete guards + delegation, and the synchronous local
  * mutations (addRule / enableRules / setDefault / values, etc.) that stage

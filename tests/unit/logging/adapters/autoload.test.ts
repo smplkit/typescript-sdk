@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Adapter auto-loading and the remaining live-surface edge paths of the
  * fused LoggingClient: the periodic flush timer, the level-change metric in

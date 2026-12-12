@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The Smpl Logging client — one unified `LoggingClient`.
  *

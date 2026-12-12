@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Transport } from "../../src/transport.js";
 import { SDK_USER_AGENT } from "../../src/user_agent.js";

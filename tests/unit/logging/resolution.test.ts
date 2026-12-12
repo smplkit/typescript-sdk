@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the level resolution algorithm. Mirrors python-sdk's
  * tests/unit/logging/test_resolution.py — every step of the chain,

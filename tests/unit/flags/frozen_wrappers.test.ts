@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for frozen value wrappers (rules 5 + 8 of PR #127):
  *   FlagValue, FlagRule, FlagEnvironment, ConfigEnvironment, LoggerEnvironment.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Pure config helpers shared by every client.
  *

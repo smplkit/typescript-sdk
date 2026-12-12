@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the fused Jobs surface — `client.jobs.*`, `client.jobs.runs.*`,
  * and the active-record {@link Job} model.

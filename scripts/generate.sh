@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+
 # Generate TypeScript types from OpenAPI specs.
 #
 # Usage:

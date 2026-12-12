@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, it, expect, vi } from "vitest";
 import { AccountSettings } from "../../../src/account/models.js";
 import type { AccountSettingsModelClient } from "../../../src/account/models.js";

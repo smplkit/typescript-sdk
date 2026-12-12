@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Per-request evaluation context — the AsyncLocalStorage-backed store, the
  * restorable {@link ContextScope}, and the `Symbol.dispose` polyfill.

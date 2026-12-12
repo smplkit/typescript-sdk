@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Internal debug logging for the smplkit SDK.
  *

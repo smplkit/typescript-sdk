@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The default `smplkit-sdk-ts/<version>` User-Agent.
  *

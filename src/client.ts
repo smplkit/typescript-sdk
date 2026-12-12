@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Top-level SDK client — SmplClient.
  *

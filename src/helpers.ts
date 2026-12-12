@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Shared helper utilities used across SDK modules.
  */

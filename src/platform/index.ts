@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Smpl Platform SDK namespace.
  *

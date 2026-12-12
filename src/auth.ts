@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Authentication handling for API key auth.
  *

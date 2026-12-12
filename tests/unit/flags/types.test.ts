@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { describe, expect, it, vi } from "vitest";
 import { Context, Rule, Op } from "../../../src/flags/types.js";
 

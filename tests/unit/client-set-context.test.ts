@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * SmplClient.setContext — stashes the per-request evaluation context, registers
  * each context with the platform in the background, starts the deferred

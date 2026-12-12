@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { beforeAll, describe, expect, it } from "vitest";
 import { execSync } from "node:child_process";
 import { existsSync, readFileSync } from "node:fs";

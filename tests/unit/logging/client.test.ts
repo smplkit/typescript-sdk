@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the fused LoggingClient — the management sub-clients
  * (LoggersClient / LogGroupsClient), the logger-discovery buffer, and the

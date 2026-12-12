@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Ambient request-context seam — pure module.
  *

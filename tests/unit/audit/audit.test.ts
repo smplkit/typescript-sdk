@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the audit namespace — events, resource_types, event_types.
  */

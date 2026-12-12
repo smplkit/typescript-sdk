@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The shared standalone sub-client config resolution (`subclient_config.ts`):
  *

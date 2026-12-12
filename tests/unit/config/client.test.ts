@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Tests for the management/CRUD + discovery surface of the fused
  * ConfigClient: construction (standalone + wired), `new` / `get` / `list` /

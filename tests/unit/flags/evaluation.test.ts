@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Local JSON Logic evaluation via the synchronous `_evaluateHandle` path.
  *

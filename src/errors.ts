@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Structured SDK error types.
  *

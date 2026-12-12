@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Targeted tests for AuditEventBuffer's edge paths — overflow eviction,
  * permanent failure drop, transient retry with backoff, gave-up branch,

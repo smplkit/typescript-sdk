@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * FlagsClient end-to-end behaviour:
  *

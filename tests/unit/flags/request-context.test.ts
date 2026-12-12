@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Flag evaluation honours the per-request context set via `client.setContext`
  * (the AsyncLocalStorage store), and the precedence between it, an explicit

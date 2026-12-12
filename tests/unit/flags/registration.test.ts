@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Flag-discovery surface: the owned FlagRegistrationBuffer (add/dedup/peek/
  * commit/pendingCount) plus the client's register / flush / pendingCount and

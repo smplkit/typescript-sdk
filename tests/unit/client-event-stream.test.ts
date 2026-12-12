@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { SmplClient } from "../../src/client.js";
 import { EventStream } from "../../src/event_stream.js";

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * The `@smplkit/sdk/<subsystem>` edge subpath entries:
  *

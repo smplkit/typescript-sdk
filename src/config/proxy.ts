@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * LiveConfigProxy — live, dict-like, read-only view of a config's resolved values.
  *
