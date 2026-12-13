@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Demonstrates the smplkit SDK for Smpl Audit.
  *

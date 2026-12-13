@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Setup and simulation helpers for `config_runtime_showcase.ts`. */
 
 import { SmplClient, SmplkitNotFoundError } from "../../src/index.js";

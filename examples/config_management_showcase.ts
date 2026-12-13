@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /**
  * Demonstrates the smplkit management SDK for Smpl Config.
  *

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Setup / cleanup helpers for `flags_runtime_showcase.ts`. */
 
 import { SmplClient, FlagValue, Op, Rule, SmplkitNotFoundError } from "../../src/index.js";

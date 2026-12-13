@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Setup / cleanup helpers for `config_management_showcase.ts`. */
 
 import { SmplClient, SmplkitNotFoundError } from "../../src/index.js";

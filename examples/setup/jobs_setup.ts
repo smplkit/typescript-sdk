@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 /** Setup / cleanup helpers for `jobs_showcase.ts`. */
 
 import { JobsClient, SmplNotFoundError } from "../../src/index.js";
