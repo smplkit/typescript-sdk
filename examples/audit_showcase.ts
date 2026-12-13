@@ -167,7 +167,11 @@ async function main(): Promise<void> {
     try {
       await audit.forwarders.delete(forwarderId);
     } catch (err) {
-      if (!(err instanceof SmplNotFoundError)) throw err;
+      if (!(err instanceof SmplNotFoundError)) {
+        // report rather than rethrow, so an earlier failure isn't masked
+        console.error("Failed to delete the showcase forwarder:", err);
+        process.exitCode = 1;
+      }
     }
     client.close();
   }
